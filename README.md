@@ -5,7 +5,7 @@
 
 
 
-# 👋 안녕하세요, 펌웨어 개발자를 꿈꾸는 이가영입니다!
+# 👋 안녕하세요, 펌웨어 개발자를 준비하는 이가영입니다!
 
 💡 하드웨어와 소프트웨어를 연결하는 MCU 펌웨어 개발에 관심이 있습니다.  
 🔧 STM32 기반의 다양한 임베디드 프로젝트를 진행하며 개발 역량을 쌓고 있습니다.  
@@ -19,15 +19,15 @@
 
 ## 🚀 주요 프로젝트
 
-- **[아파트 공구 대여 스마트 관리 시스템](https://github.com/gayoung228/Parts-Rental-and-Storage.git)**  
+- **[🏢아파트 공구 대여 스마트 관리 시스템](https://github.com/gayoung228/Parts-Rental-and-Storage.git)**  
   STM32 기반 아파트 공용 공구 대여 및 반납 관리 시스템  
   `2026.10` · 팀 프로젝트
 
-- **[TERRA - 자율주행 로버](https://github.com/gayoung228/group-project.git)**  
+- **[🚗TERRA - 자율주행 로버](https://github.com/gayoung228/group-project.git)**  
   STM32F411RE 기반 센서 및 모터 제어를 활용한 2륜 자율주행 로버  
   `2026.08` · 팀 프로젝트
 
-- **[미로 탈출 게임](https://github.com/gayoung228/ExitMaze.git)**  
+- **[🧩미로 탈출 게임](https://github.com/gayoung228/ExitMaze.git)**  
   OpenCV와 MediaPipe를 활용한 손동작 기반 미로 탈출 게임  
   `2026.07` · 팀 프로젝트
 
