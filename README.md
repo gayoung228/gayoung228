@@ -78,6 +78,11 @@
 
 ---
 
+### 📚 실습 기록
+- [Practice-Firmware](https://github.com/아이디/Practice-Firmware) — Cortex-M 펌웨어·디바이스 드라이버
+
+---
+
 ## 📊 GitHub Stats
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=gayoung228&show_icons=true&theme=tokyonight)
