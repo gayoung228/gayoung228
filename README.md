@@ -19,6 +19,10 @@
 
 ## 🚀 주요 프로젝트
 
+- **[🤖 CORA · 협력형 자율주행 쓰레기 수거 로봇](https://github.com/JuEuPy/cora-robotics.git)**  
+  **Co**operative **R**ecycling **A**gents · 차량 2대가 협력하여 쓰레기를 수거하고 배출하는 자율주행 로봇 시스템  
+  `2027.1` · 팀 프로젝트
+
 - **[🏢아파트 공구 대여 스마트 관리 시스템](https://github.com/gayoung228/Parts-Rental-and-Storage.git)**  
   STM32 기반 아파트 공용 공구 대여 및 반납 관리 시스템  
   `2026.10` · 팀 프로젝트
